@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This is Anushka Mani Tripathi!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Anushka Mani Tripathi</h1>
+            <p class="tagline">learning at every point of time.</p>
+        </header>
+
+        <section id="bio">
+            <h2>About Me</h2>
+            <p>I am 20 years old and currently studying at IIT Madras Zanzibar. I like to dance, and find science in it!</p>
+        </section>
+
+        <section id="My Interests">
+            <h2>Here are my interests:</h2>
+            <ul>
+                <li>Dance</li>
+                <li>Sports</li>
+                <li>Science</li>
+                <li>Overthinking</li>
+            </ul>
+        </section>
+
+        <section id="contact-form">
+            <h2>Get in Touch</h2>
+            <form id="messageForm">
+                <div class="form-group">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+        
+        <section id="interactivity">
+            <h2>Interactive Features</h2>
+            <button class="action-btn" onclick="toggleTheme()">Toggle Dark Mode</button>
+            
+            <button class="action-btn" onclick="countClicks()">Click Me!</button>
+            <p id="clickCount">Clicks: 0</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
